@@ -10,11 +10,15 @@ Final-year B.Tech Computer Science (AI & ML) student at VIT Bhopal, graduating i
 
 | Project | What it does | Built with |
 | --- | --- | --- |
-| [Medz user app](https://github.com/Shrey3satdeve/medz-user-app) | Order medicines and book lab tests | React Native, TypeScript, Firebase, Razorpay |
-| [Medz delivery app](https://github.com/Shrey3satdeve/medz-delivery-app) | Accept orders, share live location and track earnings | React Native, TypeScript, Firebase |
 | [GREYADS](https://github.com/Shrey3satdeve/GREYADS) | Discover events, book tickets and scan QR codes at entry | React Native, Cloud Functions, Razorpay |
-| [Smart AI Resume Analyser](https://github.com/Shrey3satdeve/smart-AI-resume-analyser) | Score resumes and compare them with a job description | Python, Flask, spaCy, scikit-learn |
+| [Medz delivery app](https://github.com/Shrey3satdeve/medz-delivery-app) | Accept orders, share live location and track earnings | React Native, TypeScript, Firebase |
+| [Medz website](https://github.com/Shrey3satdeve/Medz) | Book blood tests at home ([live site](https://medz.co.in/)) | JavaScript, HTML, CSS, Three.js |
+| [Voice Agent Safety Audit](https://github.com/Shrey3satdeve/yubi-challenge-23BAI11122) | Check call transcripts for leaked personal data and policy violations | Python, scikit-learn, Pydantic, Docker |
 | [Portfolio](https://github.com/Shrey3satdeve/shreyash-portfolio-v2) | Personal website with scroll animations | React, TypeScript, Vite, GSAP |
+| Medz user app | Order medicines and book lab tests | React Native, TypeScript, Firebase, Razorpay |
+| Smart AI Resume Analyser | Score resumes and compare them with a job description | Python, Flask, spaCy, scikit-learn |
+
+For projects without a link, I can walk through the code on request.
 
 ## Experience
 
